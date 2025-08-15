@@ -36,3 +36,18 @@
     transform: rotate(360deg);
   }
 }
+
+.board-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 5px; /* space between rows */
+    align-items: center;
+    justify-content: center;
+}
+
+.square-main-container {
+    display: flex;
+    gap: 5px; /* space between columns */
+}
+
